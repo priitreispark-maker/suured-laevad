@@ -7,41 +7,19 @@ X-WR-CALNAME:Suured kruiisilaevad Tallinnas
 X-WR-CALDESC:Tallinna Sadama kruiisigraafikust automaatselt genereeritud kalender. Näidatakse laevu pikkusega vähemalt 250 m. Samal päeval sadamas olevad laevad on koondatud üheks kalendrisündmuseks.
 X-WR-TIMEZONE:Europe/Tallinn
 BEGIN:VEVENT
-UID:fbbe26b5af4167b053ccd8b6@suured-laevad
-DTSTAMP:20261101T124745Z
-DTSTART:20261103T053000Z
-DTEND:20261103T215900Z
-SUMMARY:🚢 MEIN SCHIFF FLOW Tallinnas
-DESCRIPTION:Laevu sadamas: 1\n\n🚢 MEIN SCHIFF FLOW\n   Saabub: 07:30\n   Väljub:  23:59\n   Pikkus:  332.63 m\n\nAllikas:\nhttps://www.ts.ee/kruiisid/
-LOCATION:VANASADAM\, Tallinn
-URL:https://www.ts.ee/kruiisid/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f9adbc1f94b78b9c499014a5@suured-laevad
-DTSTAMP:20261101T124745Z
-DTSTART:20261201T053000Z
-DTEND:20261201T215900Z
-SUMMARY:🚢 MEIN SCHIFF FLOW Tallinnas
-DESCRIPTION:Laevu sadamas: 1\n\n🚢 MEIN SCHIFF FLOW\n   Saabub: 07:30\n   Väljub:  23:59\n   Pikkus:  332.63 m\n\nAllikas:\nhttps://www.ts.ee/kruiisid/
-LOCATION:VANASADAM\, Tallinn
-URL:https://www.ts.ee/kruiisid/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:0013cf3e70b4c64ecc8886de@suured-laevad
-DTSTAMP:20261101T124745Z
-DTSTART:20261212T053000Z
-DTEND:20261212T160000Z
+UID:df136270d2e8f179b44b92aa@suured-laevad
+DTSTAMP:20261202T012622Z
+DTSTART:20261211T070000Z
+DTEND:20261211T215900Z
 SUMMARY:🚢 MEIN SCHIFF 3 Tallinnas
-DESCRIPTION:Laevu sadamas: 1\n\n🚢 MEIN SCHIFF 3\n   Saabub: 07:30\n   Väljub:  18:00\n   Pikkus:  293.20 m\n\nAllikas:\nhttps://www.ts.ee/kruiisid/
+DESCRIPTION:Laevu sadamas: 1\n\n🚢 MEIN SCHIFF 3\n   Saabub: 09:00\n   Väljub:  23:59\n   Pikkus:  293.20 m\n\nAllikas:\nhttps://www.ts.ee/kruiisid/
 LOCATION:VANASADAM\, Tallinn
 URL:https://www.ts.ee/kruiisid/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9cf5457da3cf589a88aa9232@suured-laevad
-DTSTAMP:20261101T124745Z
+DTSTAMP:20261202T012622Z
 DTSTART:20261227T090000Z
 DTEND:20261227T215900Z
 SUMMARY:🚢 AIDAPRIMA Tallinnas
